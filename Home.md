@@ -9,4 +9,5 @@ Welcome to the pyrography wiki!
 
 API:
 - [Client methods](https://github.com/d3cryptofc/pyrography/wiki/Client-methods)
+- [Message methods](https://github.com/d3cryptofc/pyrography/wiki/Message-methods)
 - [Filters](https://github.com/d3cryptofc/pyrography/wiki/Filters)
