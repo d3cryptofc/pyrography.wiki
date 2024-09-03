@@ -1,4 +1,4 @@
-## message_id(ids: Union[int, Iterable[int]])
+## message_id(ids: int | Iterable[int])
   Filter updates that match a given message id.
 
   **Can be applied to handlers that receive one of the following updates:**
