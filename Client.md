@@ -1,4 +1,3 @@
-# Client
 ## wait_for(type: Update | None = Message, filter: Filter | None = None, timeout: int | None = 60)
   Waits for a dispatcher update.
 
