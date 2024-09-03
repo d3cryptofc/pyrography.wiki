@@ -3,10 +3,10 @@
 
   **Optional args:**
 
-  type: Type of update to receive, by default are text messages, if None any type will be received.<br>
-  filter: Specific filter for the update, by default there is no filter.<br>
-  timeout: Timeout in seconds, default is 60 seconds.<br>
+  - `type`: Type of update to receive, by default are text messages, if None any type will be received.
+  - `filter`: Specific filter for the update, by default there is no filter.
+  - `timeout`: Timeout in seconds, default is 60 seconds.
 
   **Raises:**
 
-  TimeoutError: thrown when the time limit is exceeded.
+  `TimeoutError`: thrown when the time limit is exceeded.
